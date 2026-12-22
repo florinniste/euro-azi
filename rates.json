@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T22:45:34+00:00",
+  "updated": "2026-12-22T13:00:03+00:00",
   "currencies": [
     "EUR",
     "USD",
@@ -1744,12 +1744,12 @@
         "vanzare": 5.41
       },
       "USD": {
-        "cumparare": 4.92,
-        "vanzare": 5.06
+        "cumparare": 4.93,
+        "vanzare": 5.07
       },
       "GBP": {
-        "cumparare": 6.3,
-        "vanzare": 6.48
+        "cumparare": 6.29,
+        "vanzare": 6.47
       },
       "CHF": {
         "cumparare": 5.7,
@@ -1762,30 +1762,30 @@
         "vanzare": 5.46
       },
       "USD": {
-        "cumparare": 4.89,
-        "vanzare": 5.11
+        "cumparare": 4.9,
+        "vanzare": 5.12
       },
       "GBP": {
         "cumparare": 6.25,
         "vanzare": 6.53
       },
       "CHF": {
-        "cumparare": 5.64,
-        "vanzare": 5.89
+        "cumparare": 5.65,
+        "vanzare": 5.91
       }
     },
     "BRD": {
       "EUR": {
-        "cumparare": 5.265,
+        "cumparare": 5.266,
         "vanzare": 5.431
       },
       "USD": {
-        "cumparare": 4.878,
-        "vanzare": 5.083
+        "cumparare": 4.9,
+        "vanzare": 5.106
       },
       "GBP": {
-        "cumparare": 6.264,
-        "vanzare": 6.528
+        "cumparare": 6.251,
+        "vanzare": 6.514
       },
       "CHF": {
         "cumparare": 5.6939,
@@ -1848,20 +1848,20 @@
     },
     "EximBank": {
       "EUR": {
-        "cumparare": 5.299,
-        "vanzare": 5.399
+        "cumparare": 5.2985,
+        "vanzare": 5.3985
       },
       "USD": {
-        "cumparare": 4.929,
-        "vanzare": 5.0625
+        "cumparare": 4.9285,
+        "vanzare": 5.0635
       },
       "GBP": {
         "cumparare": 6.304,
-        "vanzare": 6.4745
+        "vanzare": 6.464
       },
       "CHF": {
-        "cumparare": 5.694,
-        "vanzare": 5.848
+        "cumparare": 5.713,
+        "vanzare": 5.833
       }
     },
     "Libra Bank": {
@@ -1884,38 +1884,38 @@
     },
     "Intesa Sanpaolo Bank": {
       "EUR": {
-        "cumparare": 5.247,
-        "vanzare": 5.4469
+        "cumparare": 5.2715,
+        "vanzare": 5.4214
       },
       "USD": {
-        "cumparare": 4.8986,
-        "vanzare": 5.0985
+        "cumparare": 4.9316,
+        "vanzare": 5.0815
       },
       "GBP": {
-        "cumparare": 6.2703,
-        "vanzare": 6.4703
+        "cumparare": 6.2943,
+        "vanzare": 6.4443
       },
       "CHF": {
-        "cumparare": 5.6565,
-        "vanzare": 5.8565
+        "cumparare": 5.6964,
+        "vanzare": 5.8464
       }
     },
     "Patria Bank": {
       "EUR": {
-        "cumparare": 5.2521,
-        "vanzare": 5.4597
+        "cumparare": 5.2765,
+        "vanzare": 5.4305
       },
       "USD": {
-        "cumparare": 4.8564,
-        "vanzare": 5.1364
+        "cumparare": 4.9155,
+        "vanzare": 5.0955
       },
       "GBP": {
-        "cumparare": 6.2236,
-        "vanzare": 6.5413
+        "cumparare": 6.278,
+        "vanzare": 6.468
       },
       "CHF": {
-        "cumparare": 5.6336,
-        "vanzare": 5.909
+        "cumparare": 5.695,
+        "vanzare": 5.855
       }
     }
   }
