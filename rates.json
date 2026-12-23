@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T12:44:53+00:00",
+  "updated": "2026-12-23T19:22:04+00:00",
   "currencies": [
     "EUR",
     "USD",
@@ -1848,20 +1848,20 @@
     },
     "EximBank": {
       "EUR": {
-        "cumparare": 5.298,
-        "vanzare": 5.398
+        "cumparare": 5.299,
+        "vanzare": 5.399
       },
       "USD": {
-        "cumparare": 4.942,
-        "vanzare": 5.077
+        "cumparare": 4.948,
+        "vanzare": 5.082
       },
       "GBP": {
-        "cumparare": 6.312,
-        "vanzare": 6.472
+        "cumparare": 6.301,
+        "vanzare": 6.4715
       },
       "CHF": {
-        "cumparare": 5.722,
-        "vanzare": 5.842
+        "cumparare": 5.707,
+        "vanzare": 5.8615
       }
     },
     "Libra Bank": {
