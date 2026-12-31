@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T13:31:35+00:00",
+  "updated": "2026-12-31T21:36:12+00:00",
   "currencies": [
     "EUR",
     "USD",
@@ -1744,16 +1744,16 @@
         "vanzare": 5.41
       },
       "USD": {
-        "cumparare": 4.98,
-        "vanzare": 5.12
+        "cumparare": 4.99,
+        "vanzare": 5.13
       },
       "GBP": {
         "cumparare": 6.33,
         "vanzare": 6.51
       },
       "CHF": {
-        "cumparare": 5.73,
-        "vanzare": 5.87
+        "cumparare": 5.74,
+        "vanzare": 5.88
       }
     },
     "UniCredit Bank": {
