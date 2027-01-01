@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T21:36:12+00:00",
+  "updated": "2027-01-01T13:59:21+00:00",
   "currencies": [
     "EUR",
     "USD",
@@ -1784,12 +1784,12 @@
         "vanzare": 5.156
       },
       "GBP": {
-        "cumparare": 6.282,
-        "vanzare": 6.546
+        "cumparare": 6.291,
+        "vanzare": 6.556
       },
       "CHF": {
-        "cumparare": 5.6378,
-        "vanzare": 5.9269
+        "cumparare": 5.6578,
+        "vanzare": 5.9479
       }
     },
     "BCR": {
@@ -1902,20 +1902,20 @@
     },
     "Patria Bank": {
       "EUR": {
-        "cumparare": 5.278,
-        "vanzare": 5.432
+        "cumparare": 5.2496,
+        "vanzare": 5.4572
       },
       "USD": {
-        "cumparare": 4.9625,
-        "vanzare": 5.1425
+        "cumparare": 4.9134,
+        "vanzare": 5.1944
       },
       "GBP": {
-        "cumparare": 6.3095,
-        "vanzare": 6.4995
+        "cumparare": 6.2533,
+        "vanzare": 6.5716
       },
       "CHF": {
-        "cumparare": 5.725,
-        "vanzare": 5.885
+        "cumparare": 5.6697,
+        "vanzare": 5.9459
       }
     }
   }
